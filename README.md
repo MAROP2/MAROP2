@@ -16,8 +16,8 @@ Currently, I'm on a personal journey to master my craft and achieve my goals thr
 
 ### 📫 Reach Out!
 Looking for someone to configure your server, build a bot, or write an automation script? I'm available for freelance work!
-- **Email:** (Check my GitHub profile or DM me on Discord)
-- **Discord:** [Your Discord Username]
+- **Email:** admin@marop2.com
+- **Discord:** [marop2]
 
 ---
 *"Consistency beats intensity. Everyday."*
